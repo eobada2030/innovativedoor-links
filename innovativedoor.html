@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovative Door System - روابطنا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: linear-gradient(180deg, #191817 0%, #1e1c1a 50%, #252220 100%);
+            min-height: 100vh;
+            font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+            direction: rtl;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .logo-section {
+            text-align: center;
+            margin-bottom: 25px;
+            animation: fadeInDown 0.8s ease;
+        }
+        .logo-section img {
+            width: 160px;
+            height: auto;
+            filter: drop-shadow(0 6px 30px rgba(188,141,109,0.4));
+            margin-bottom: 8px;
+        }
+        .logo-section p {
+            color: #BC8D6D;
+            font-size: 13px;
+            margin: 0;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            opacity: 0.7;
+            font-weight: 500;
+        }
+
+        .gold-line {
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #BC8D6D, transparent);
+            margin-bottom: 35px;
+            animation: expandWidth 1s ease 0.3s both;
+        }
+
+        .links-container {
+            width: 100%;
+            max-width: 440px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .link-btn {
+            text-decoration: none;
+            display: block;
+            border-radius: 18px;
+            padding: 16px 22px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .link-btn:hover {
+            transform: translateY(-3px) scale(1.01);
+        }
+
+        .btn-store {
+            background: linear-gradient(135deg, #BC8D6D 0%, #a0785a 100%);
+            color: #191817;
+            box-shadow: 0 10px 40px rgba(188,141,109,0.3);
+            border: 1px solid rgba(188,141,109,0.4);
+            animation: fadeInUp 0.6s ease 0.1s both;
+        }
+        .btn-store:hover {
+            box-shadow: 0 14px 50px rgba(188,141,109,0.4);
+        }
+
+        .btn-website {
+            background: rgba(188,141,109,0.05);
+            color: #BC8D6D;
+            border: 2px solid #BC8D6D;
+            box-shadow: 0 4px 20px rgba(188,141,109,0.08);
+            animation: fadeInUp 0.6s ease 0.2s both;
+        }
+        .btn-website:hover {
+            background: rgba(188,141,109,0.12);
+            box-shadow: 0 10px 35px rgba(188,141,109,0.15);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: #ffffff;
+            box-shadow: 0 10px 40px rgba(37,211,102,0.25);
+            border: 1px solid rgba(255,255,255,0.1);
+            animation: fadeInUp 0.6s ease 0.3s both;
+        }
+        .btn-whatsapp:hover {
+            box-shadow: 0 14px 50px rgba(37,211,102,0.4);
+        }
+
+        .btn-call {
+            background: rgba(188,141,109,0.03);
+            color: #BC8D6D;
+            border: 2px solid rgba(188,141,109,0.35);
+            box-shadow: 0 4px 20px rgba(188,141,109,0.06);
+            animation: fadeInUp 0.6s ease 0.4s both;
+        }
+        .btn-call:hover {
+            background: rgba(188,141,109,0.12);
+            box-shadow: 0 10px 35px rgba(188,141,109,0.15);
+        }
+
+        .icon-box {
+            width: 50px;
+            height: 50px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            overflow: hidden;
+        }
+        .icon-box img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+        }
+
+        .btn-text {
+            flex: 1;
+            text-align: right;
+        }
+        .btn-title {
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .btn-subtitle {
+            font-size: 11px;
+            opacity: 0.65;
+            margin-top: 3px;
+            font-weight: 500;
+        }
+
+        .arrow {
+            font-size: 20px;
+            opacity: 0.5;
+            font-weight: 300;
+        }
+
+        .divider {
+            margin-top: 40px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            animation: fadeIn 1s ease 0.6s both;
+        }
+        .divider-line {
+            width: 30px;
+            height: 1px;
+            background: rgba(188,141,109,0.3);
+        }
+        .divider-dot {
+            width: 10px;
+            height: 10px;
+            border: 2px solid rgba(188,141,109,0.4);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .divider-dot-inner {
+            width: 4px;
+            height: 4px;
+            background: #BC8D6D;
+            border-radius: 50%;
+        }
+
+        .footer {
+            margin-top: 25px;
+            text-align: center;
+            animation: fadeIn 1s ease 0.7s both;
+        }
+        .footer p {
+            color: rgba(188,141,109,0.5);
+            font-size: 11px;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+        .footer .sub {
+            color: rgba(188,141,109,0.35);
+            font-size: 10px;
+            margin-top: 6px;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes expandWidth {
+            from { width: 0; opacity: 0; }
+            to { width: 80px; opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo-section">
+        <img src="https://i.postimg.cc/cHc2wzwd/lwghw-Photoroom.png" alt="Innovative Door System">
+        <p>Innovative Door System</p>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <div class="links-container">
+
+        <a href="https://salla.sa/innovativedoorsystem" target="_blank" class="link-btn btn-store">
+            <div class="icon-box" style="background: rgba(25,24,23,0.12);">
+                <img src="https://i.postimg.cc/ZKFtHq3T/pngtree-shopping-basket-icon-png-image-1259407-Photoroom.png" alt="متجر" style="filter: brightness(0.15);">
+            </div>
+            <div class="btn-text">
+                <div class="btn-title">المتجر الإلكتروني</div>
+                <div class="btn-subtitle">تسوق منتجاتنا أونلاين</div>
+            </div>
+            <div class="arrow">←</div>
+        </a>
+
+        <a href="https://innovativedoorsystem.com/ar/" target="_blank" class="link-btn btn-website">
+            <div class="icon-box" style="background: rgba(188,141,109,0.1);">
+                <img src="https://i.postimg.cc/wBNdyFwD/images-(3)-Photoroom.png" alt="موقع" style="filter: brightness(1.2) sepia(0.3) hue-rotate(-10deg);">
+            </div>
+            <div class="btn-text">
+                <div class="btn-title">الموقع الرسمي</div>
+                <div class="btn-subtitle">تعرف على شركتنا</div>
+            </div>
+            <div class="arrow">←</div>
+        </a>
+
+        <a href="https://wa.me/966563323878" target="_blank" class="link-btn btn-whatsapp">
+            <div class="icon-box" style="background: rgba(255,255,255,0.15);">
+                <img src="https://i.postimg.cc/VsrXStwJ/images-(2)-(1)-Photoroom.png" alt="واتساب">
+            </div>
+            <div class="btn-text">
+                <div class="btn-title">تواصل واتساب</div>
+                <div class="btn-subtitle">+966 56 332 3878</div>
+            </div>
+            <div class="arrow">←</div>
+        </a>
+
+        <a href="tel:+966563323878" class="link-btn btn-call">
+            <div class="icon-box" style="background: rgba(188,141,109,0.08);">
+                <img src="https://i.postimg.cc/JhhLGWGS/pngtree-calling-icon-for-your-project-png-image-1898555-(1)-Photoroom.png" alt="اتصال" style="filter: brightness(1.2) sepia(0.3) hue-rotate(-10deg);">
+            </div>
+            <div class="btn-text">
+                <div class="btn-title">اتصل بنا</div>
+                <div class="btn-subtitle">+966 56 332 3878</div>
+            </div>
+            <div class="arrow">←</div>
+        </a>
+
+    </div>
+
+    <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-dot"><div class="divider-dot-inner"></div></div>
+        <div class="divider-line"></div>
+    </div>
+
+    <div class="footer">
+        <p>© 2024 Innovative Door System</p>
+        <p class="sub">رائدون منذ 2010 في توريد المقابض والأقفال</p>
+    </div>
+
+</body>
+</html>
